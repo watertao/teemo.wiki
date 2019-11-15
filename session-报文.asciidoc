@@ -1,0 +1,30 @@
+[source, javascript]
+----
+{
+        id:'1231',
+        type: {
+          code: '1',
+          name: '超级用户',
+        },
+        login_name: 'watertao',
+        name: '吴涛',
+        organization: {
+          department: {
+            id: 2,
+            name: '信息技术部',
+          },
+          company: {
+            id: 3,
+            name: 'XXX有限公司',
+          },
+        },
+        resources: [
+          'GET /aa/{userId}/bb',
+          'GET /aa/{userId}',
+        ],
+        roles: [
+          { id: 1, code: 'ROLE_DEVELOPER', name: '开发人员' },
+          { id: 2, code: 'ROLE_TESTER', name: '测试人员' },
+        ],
+      }
+----
